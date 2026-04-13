@@ -1,0 +1,26 @@
+# Core scientific stack
+numpy
+scipy
+pandas
+xarray
+netCDF4
+h5py
+
+# Geospatial and radar
+wradlib
+rioxarray
+pyproj
+# GDAL provides osgeo.gdal; installation may require system packages
+GDAL
+
+# Plotting and dashboards
+matplotlib
+hvplot
+panel
+
+# Notebooks
+jupyter
+
+# HTTP and utilities
+requests
+ratelimit
